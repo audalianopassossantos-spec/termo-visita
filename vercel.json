@@ -1,5 +1,5 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [
@@ -8,15 +8,33 @@
           "value": "venda.apsgrupo.com.br"
         }
       ],
-      "destination": "/autorizacao.html"
+      "destination": "https://www.apsimoveis.com.br/documento/autorizacao-venda",
+      "permanent": false
     },
     {
-      "source": "/verificar/:codigo",
-      "destination": "/verificar.html"
+      "source": "/",
+      "destination": "https://www.apsimoveis.com.br/documento/termo-visita",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.apsimoveis.com.br/documento/termo-visita",
+      "permanent": false
     },
     {
       "source": "/autorizacao",
-      "destination": "/autorizacao.html"
+      "destination": "https://www.apsimoveis.com.br/documento/autorizacao-venda",
+      "permanent": false
+    },
+    {
+      "source": "/autorizacao.html",
+      "destination": "https://www.apsimoveis.com.br/documento/autorizacao-venda",
+      "permanent": false
+    },
+    {
+      "source": "/verificar/:codigo",
+      "destination": "https://www.apsimoveis.com.br/verificar/:codigo",
+      "permanent": false
     }
   ]
 }
